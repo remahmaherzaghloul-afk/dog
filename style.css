@@ -9,8 +9,8 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #fffaf4;
+    font-family: Georgia, serif;
+    background: #8a7152;
     color: #45372f;
 }
 
@@ -70,7 +70,7 @@ nav a:hover {
 .hero h1 {
     font-size: 65px;
     margin: 15px 0;
-    color: #553b2d;
+    color: #315b75;
 }
 
 .hero p {
@@ -96,8 +96,8 @@ nav a:hover {
 }
 
 .hero img {
-    width: 420px;
-    height: 420px;
+    width: 380px;
+    height: 350px;
     object-fit: cover;
     border-radius: 50%;
     border: 10px solid white;
@@ -193,15 +193,15 @@ section {
 }
 
 .gallery img {
-    width: 100%;
-    height: 280px;
+    width: 110%;
+    height: 270px;
     object-fit: cover;
-    border-radius: 18px;
-    transition: 0.3s;
+    border-radius: 20px;
+    transition: 0.4s;
 }
 
 .gallery img:hover {
-    transform: scale(1.03);
+    transform: scale(1.06);
 }
 
 /* FOOTER */
